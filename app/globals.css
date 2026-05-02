@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #050d1f;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11", "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle background texture (fixed, behind content). */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(20, 184, 166, 0.08), transparent 50%),
+    radial-gradient(circle at 80% 100%, rgba(59, 130, 246, 0.06), transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.3);
+  color: #f0fdfa;
+}
+
+/* Keyboard focus ring — visible on every interactive element. */
+@layer base {
+  *:focus {
+    outline: none;
+  }
+  *:focus-visible {
+    outline: 2px solid #14b8a6;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  a:focus-visible,
+  button:focus-visible,
+  [role="button"]:focus-visible {
+    outline-offset: 3px;
+  }
+}
+
+/* Skip-to-content link, only visible when focused. */
+.skip-link {
+  position: absolute;
+  top: -64px;
+  left: 16px;
+  z-index: 50;
+  padding: 8px 16px;
+  background: #0a1628;
+  border: 1px solid #14b8a6;
+  border-radius: 6px;
+  color: #f0fdfa;
+  font-size: 14px;
+  transition: top 150ms ease;
+}
+.skip-link:focus {
+  top: 16px;
+}
+
+/* === Entrance animations === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 360ms cubic-bezier(0.22, 0.61, 0.36, 1) backwards;
+}
+
+/* Staggered grid: each direct child is delayed by 50ms (max 12). */
+.stagger-grid > * {
+  animation: fadeInUp 360ms cubic-bezier(0.22, 0.61, 0.36, 1) backwards;
+}
+.stagger-grid > *:nth-child(1)  { animation-delay: 0ms; }
+.stagger-grid > *:nth-child(2)  { animation-delay: 40ms; }
+.stagger-grid > *:nth-child(3)  { animation-delay: 80ms; }
+.stagger-grid > *:nth-child(4)  { animation-delay: 120ms; }
+.stagger-grid > *:nth-child(5)  { animation-delay: 160ms; }
+.stagger-grid > *:nth-child(6)  { animation-delay: 200ms; }
+.stagger-grid > *:nth-child(7)  { animation-delay: 240ms; }
+.stagger-grid > *:nth-child(8)  { animation-delay: 280ms; }
+.stagger-grid > *:nth-child(9)  { animation-delay: 320ms; }
+.stagger-grid > *:nth-child(10) { animation-delay: 360ms; }
+.stagger-grid > *:nth-child(11) { animation-delay: 400ms; }
+.stagger-grid > *:nth-child(12) { animation-delay: 440ms; }
+
+/* === Skeleton shimmer === */
+@keyframes skeletonShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 0%,
+    rgba(255, 255, 255, 0.08) 50%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.6s ease-in-out infinite;
+  border-radius: 6px;
+}
+
+/* Honour prefers-reduced-motion: disable transforms, pulses, shimmers. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .stagger-grid > *,
+  .fade-in-up,
+  .skeleton {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .skeleton {
+    background: rgba(255, 255, 255, 0.05) !important;
+  }
+}

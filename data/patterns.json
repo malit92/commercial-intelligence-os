@@ -1,0 +1,76 @@
+{
+  "wonExamples": [
+    {
+      "tenderId": "oil-india-wireline-2024",
+      "winner": "Baker Hughes",
+      "category": "Wireline / NOC India"
+    },
+    {
+      "tenderId": "invictus-baker-hughes-zimbabwe",
+      "winner": "Baker Hughes",
+      "category": "Integrated Well Services / Frontier Africa"
+    },
+    {
+      "tenderId": "slb-petrobras-integrated-2025",
+      "winner": "SLB",
+      "category": "Integrated Services / Mega-tier offshore Brazil"
+    }
+  ],
+  "lostOrCompetitorWonExamples": [
+    {
+      "tenderId": "oil-india-ids2-2022",
+      "winner": "SLB / M-I Consortium",
+      "lostBy": ["Baker Hughes", "Halliburton"],
+      "category": "Integrated Drilling / NOC India"
+    }
+  ],
+  "eoiOrPreTenderExamples": [
+    {
+      "tenderId": "halliburton-guyana-eoi-environmental",
+      "category": "Environmental Consulting / Pre-tender / Guyana / Buyer = Halliburton"
+    }
+  ],
+  "awardIntelligenceExamples": [
+    {
+      "tenderId": "slb-petrobras-integrated-2025",
+      "category": "Mega-tier ultra-deepwater integrated"
+    }
+  ],
+  "patternsDetected": [
+    {
+      "id": "integrated-package-wins",
+      "title": "Integrated service packages win complex scopes",
+      "evidence": ["invictus-baker-hughes-zimbabwe", "slb-petrobras-integrated-2025", "oil-india-ids2-2022"],
+      "summary": "When operators bundle 5+ adjacent service lines into one tender, the awarding pattern strongly favors single-source integrated bidders or formal consortia. Across 3 instances in the demo dataset, fragmented multi-vendor bids do not surface as winners.",
+      "transferability": "high — applies to drilling, well services, completions when scope is multi-line"
+    },
+    {
+      "id": "noc-credibility-required",
+      "title": "NOC contracts require local and technical credibility",
+      "evidence": ["oil-india-wireline-2024", "oil-india-ids2-2022"],
+      "summary": "Both Oil India awards in the dataset go to bidders with established India NOC track record. Long-term presence appears as a precondition, not a differentiator.",
+      "transferability": "high for India / Middle East NOC; medium for IOC tenders"
+    },
+    {
+      "id": "consortium-as-competitive-lever",
+      "title": "Consortium structuring is a winning lever for bundled NOC tenders",
+      "evidence": ["oil-india-ids2-2022"],
+      "summary": "SLB/M-I consortium structure won integrated drilling services where standalone Big-3 bidders did not. Suggests that bundling a specialist (drilling fluids) with a generalist (drilling) outperforms own-portfolio-only bidding for bundled tenders.",
+      "transferability": "medium — specific to integrated tender structures; weaker single-line"
+    },
+    {
+      "id": "buyer-side-eoi-as-intel",
+      "title": "Big-3 procurement EOIs reveal buyer-side competitive posture",
+      "evidence": ["halliburton-guyana-eoi-environmental"],
+      "summary": "When a Big-3 service company issues procurement EOI in a frontier jurisdiction, it signals upstream investment, local-content compliance posture, and adjacent service-line gaps. Inverted intelligence channel.",
+      "transferability": "medium — actionable only for service providers serving Big-3"
+    },
+    {
+      "id": "specialty-tech-decouples-from-integrated",
+      "title": "Specialty technology wins decouple from integrated awards",
+      "evidence": ["slb-petrobras-integrated-2025"],
+      "summary": "In the SLB / Petrobras case, the integrated services contract (drilling+cementing+fluids, 100+ wells) and the specialty completions contract (Atapu/Sepia, ICV technology) were structured as separate awards — even with the same supplier and operator. Implication: specialty technology differentiation can win adjacent awards even where integrated incumbency is held by competitor.",
+      "transferability": "high — applicable any time own portfolio has a specialty differentiator"
+    }
+  ]
+}

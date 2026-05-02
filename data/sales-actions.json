@@ -1,0 +1,52 @@
+[
+  {
+    "id": "account-brief",
+    "title": "Prepare account brief",
+    "description": "Generate a one-page profile for a target operator combining all indexed tender signals, service-line presence, and recent awards.",
+    "targetExample": "Oil India",
+    "cta": "Generate brief",
+    "stub": true
+  },
+  {
+    "id": "compare-tenders",
+    "title": "Compare similar tenders",
+    "description": "Cross-reference past awards with comparable scope, region, and contract type to surface win-pattern baseline.",
+    "targetExample": "Wireline · India · NOC",
+    "cta": "Run comparison",
+    "stub": true
+  },
+  {
+    "id": "win-themes",
+    "title": "Generate win themes",
+    "description": "Extract 3–5 win themes from past won examples in the same service line or region. Output is a draft for bid team review.",
+    "targetExample": "Integrated Well Services",
+    "cta": "Draft themes",
+    "stub": true
+  },
+  {
+    "id": "exec-brief",
+    "title": "Draft executive briefing",
+    "description": "Produce a decision-required brief in the standard format (decision / TL;DR / key facts / risks / recommendation).",
+    "targetExample": "Any indexed tender",
+    "cta": "Open briefer",
+    "stub": false,
+    "href": "/briefs"
+  },
+  {
+    "id": "cross-sell",
+    "title": "Identify cross-sell signal",
+    "description": "Detect upstream tender award that signals near-term demand for an adjacent service line at the same operator.",
+    "targetExample": "Drilling award → Completions follow-up",
+    "cta": "Scan signals",
+    "stub": true
+  },
+  {
+    "id": "competitor-positioning",
+    "title": "Build competitor positioning",
+    "description": "Generate a positioning page for a target competitor combining their public won/lost history, service lines, and inferred strength signals.",
+    "targetExample": "Big-3 service company",
+    "cta": "Build positioning",
+    "stub": false,
+    "href": "/competitors"
+  }
+]

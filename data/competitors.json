@@ -1,0 +1,126 @@
+[
+  {
+    "id": "baker-hughes",
+    "name": "Baker Hughes",
+    "publicSourceSignals": 3,
+    "wonExamples": [
+      {
+        "tenderId": "oil-india-wireline-2024",
+        "summary": "Wireline Logging Services — Oil India / India / Q4 2024"
+      },
+      {
+        "tenderId": "invictus-baker-hughes-zimbabwe",
+        "summary": "Integrated Well Services — Invictus / Zimbabwe / 2022 (cementing, mudlogging, drilling fluids, tubular running, directional drilling/logging, wellhead, PM)"
+      }
+    ],
+    "lostExamples": [
+      {
+        "tenderId": "oil-india-ids2-2022",
+        "summary": "Integrated Drilling Services IDS-2 — Oil India / India / 2022 (lost to SLB/M-I consortium)"
+      }
+    ],
+    "serviceLines": [
+      "Wireline Logging",
+      "Integrated Well Services",
+      "Cementing",
+      "Mudlogging",
+      "Drilling Fluids",
+      "Tubular Running",
+      "Directional Drilling / Logging",
+      "Wellhead Equipment",
+      "Project Management"
+    ],
+    "regions": ["India / NOC", "Africa onshore frontier", "Brazil offshore (component-level)"],
+    "strengthSignals": [
+      "Integrated well services package execution (Africa frontier basin)",
+      "Wireline logging credibility with state-owned operators",
+      "Multi-service single-source delivery for exploration campaigns",
+      "Project management ownership across cementing/fluids/directional"
+    ],
+    "weaknessSignals": [
+      "Lost integrated drilling services bid to SLB consortium in India NOC",
+      "Public sources indicate component-level (not lead) role on some Petrobras awards"
+    ],
+    "evidenceNote": "Built from 3 public sources — small sample; treat patterns as preliminary."
+  },
+  {
+    "id": "slb",
+    "name": "SLB (Schlumberger)",
+    "publicSourceSignals": 2,
+    "wonExamples": [
+      {
+        "tenderId": "slb-petrobras-integrated-2025",
+        "summary": "Integrated Services for All Petrobras Offshore — 100+ deepwater wells, 9 ultra-deepwater rigs, 3-year term, April 2025 start. Plus separate Atapu/Sepia completions award (mid-2026, Electris ICV)."
+      },
+      {
+        "tenderId": "oil-india-ids2-2022",
+        "summary": "Integrated Drilling Services IDS-2 — Oil India / India / 2022, won via SLB / M-I consortium"
+      }
+    ],
+    "lostExamples": [],
+    "serviceLines": [
+      "Integrated Drilling",
+      "Cementing",
+      "Drilling Fluids (M-I)",
+      "Completions",
+      "ICV / Flow control technology",
+      "Ultra-deepwater drilling"
+    ],
+    "regions": [
+      "Brazil offshore (mega-tier)",
+      "India NOC (consortium)",
+      "Oman, Italy (TotalEnergies), bp frame agreement (referenced in supplementary materials)"
+    ],
+    "strengthSignals": [
+      "Mega-tier integrated offshore execution at scale",
+      "Drilling + cementing + drilling fluids bundled portfolio",
+      "Differentiated technology in completions (Electris ICV)",
+      "Capacity to support 9 ultra-deepwater rigs simultaneously",
+      "Consortium structuring (with M-I) for Indian NOC tenders"
+    ],
+    "weaknessSignals": [
+      "Public sample too small to identify systematic weaknesses"
+    ],
+    "evidenceNote": "Built from 2 public sources — preliminary; mega-tier signals dominate."
+  },
+  {
+    "id": "halliburton",
+    "name": "Halliburton",
+    "publicSourceSignals": 3,
+    "wonExamples": [
+      {
+        "tenderId": "oil-india-wireline-2024",
+        "summary": "Cementing & BHP Services — Oil India / India / Q4 2024 (adjacent award to wireline winner Baker Hughes)"
+      }
+    ],
+    "lostExamples": [
+      {
+        "tenderId": "oil-india-ids2-2022",
+        "summary": "Integrated Drilling Services IDS-2 — Oil India / 2022 (lost to SLB/M-I)"
+      }
+    ],
+    "procurementSideSignals": [
+      {
+        "tenderId": "halliburton-guyana-eoi-environmental",
+        "summary": "Halliburton Guyana issued EOI for Environmental Consulting Services — buyer-side procurement signal"
+      }
+    ],
+    "serviceLines": [
+      "Cementing",
+      "BHP Services (Bottomhole Pressure)",
+      "Project presence in India NOC contracts",
+      "Local-content consulting procurement (buyer-side, Guyana)"
+    ],
+    "regions": ["India / NOC", "Guyana (procurement-side)"],
+    "strengthSignals": [
+      "Cementing-line execution credibility with Oil India",
+      "Selective bidding strategy on integrated tenders",
+      "Local-content procurement discipline in frontier jurisdictions"
+    ],
+    "weaknessSignals": [
+      "Lost integrated drilling services in India NOC tender",
+      "Sample too small to identify systematic patterns"
+    ],
+    "evidenceNote": "Built from 3 public sources (2 award-side + 1 procurement-side); preliminary."
+  }
+]

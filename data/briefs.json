@@ -1,0 +1,106 @@
+[
+  {
+    "id": "oil-india-wireline-2024",
+    "tenderId": "oil-india-wireline-2024",
+    "subject": "Oil India — Wireline Logging Award Intelligence",
+    "decisionRequired": "Use as commercial-intelligence baseline for next India NOC wireline tender",
+    "tldr": "Baker Hughes appears as the awarded supplier in a public Oil India contract record for Wireline Logging Services in Rajasthan (Q4 2024). The source provides useful baseline intelligence for service-line positioning, competitor mapping, and future bid/no-bid decision support.",
+    "keyFacts": {
+      "what": "Wireline Logging Services contract awarded by Oil India",
+      "who": "Oil India Limited (NOC)",
+      "where": "India / Rajasthan onshore",
+      "when": "Q4 2024 (publicly indexed in Oil India tender archive)",
+      "howMuch": "Contract value not disclosed in public source"
+    },
+    "strategicSignal": "High relevance — wireline-line win-pattern with NOC; adjacent cementing award offers cross-line competitor positioning data.",
+    "commercialImplication": "Public award data can be converted into structured win/loss memory. Cross-reference with [[oil-india-ids2-2022]] (different service line, different winner, same client) to begin building a full Oil India procurement profile.",
+    "risks": [
+      "Public source does not include full RFP package or evaluation criteria",
+      "Pricing not disclosed — no benchmark for own bid economics",
+      "Bid evaluation weights inferred only"
+    ],
+    "winThemes": [
+      "Wireline logging technical capability for onshore unconventional",
+      "NOC contract execution credibility in India",
+      "Long-term presence with state-owned operators"
+    ],
+    "recommendedAction": "Save as baseline win-pattern for India NOC wireline tenders. Build Oil India entity profile combining this with [[oil-india-ids2-2022]] for full procurement signature.",
+    "sourceEvidence": [
+      "Oil India tender archive (oil-india.com/archive-tender-data) — index reference"
+    ],
+    "humanApprovalGate": "Bid director / commercial director review before any operational use",
+    "generatedDate": "2026-05-02"
+  },
+  {
+    "id": "invictus-baker-hughes-zimbabwe",
+    "tenderId": "invictus-baker-hughes-zimbabwe",
+    "subject": "Invictus / Baker Hughes Integrated Well Services — Win-Pattern Reference",
+    "decisionRequired": "Use as canonical integrated-services win-pattern for frontier exploration",
+    "tldr": "Baker Hughes was awarded an integrated well services contract by Invictus Energy for the Cabora Bassa basin (Zimbabwe). Scope spans 7+ services bundled under single project management (cementing, mudlogging, drilling fluids, tubular running, directional drilling and logging, wellhead, PM). Demonstrates how integrated-package wins eliminate operator interface risk in frontier jurisdictions.",
+    "keyFacts": {
+      "what": "Integrated well services award (multi-line, single-source)",
+      "who": "Invictus Energy (E&P operator)",
+      "where": "Zimbabwe / Cabora Bassa basin (Mukuyu-2 / Mzarabani-Msasa)",
+      "when": "LOI Feb 2022 / binding May 2022 / drilling July 2022",
+      "howMuch": "Not disclosed in public source"
+    },
+    "strategicSignal": "Highly transferable to similar frontier exploration campaigns where integration de-risks operator execution.",
+    "commercialImplication": "Operators with limited internal supervisory capacity strongly prefer single-source integrated packages over multi-vendor coordination. This shifts competitive dynamics toward bidders with the broadest in-house service portfolio.",
+    "risks": [
+      "Single-bidder award reduces competitor signal in this case",
+      "Scope details from press release, not RFP",
+      "No public bid pricing for benchmarking"
+    ],
+    "winThemes": [
+      "Integrated multi-service package eliminates interface risk",
+      "Frontier-basin execution credibility (Africa onshore exploration)",
+      "Single project management ownership across drilling/cementing/fluids",
+      "Tubular running + wellhead bundled with directional drilling"
+    ],
+    "recommendedAction": "Use as canonical integrated-services case study. Identify any client in own pipeline with similar profile (early E&P, frontier basin, limited internal supervision) — high-fit account for integrated-package outreach.",
+    "sourceEvidence": [
+      "Natural Gas World press release (2022)",
+      "Oil Review Africa coverage",
+      "Energy-Pedia Mukuyu-2 detail",
+      "Energy Voice Zimbabwe coverage"
+    ],
+    "humanApprovalGate": "Bid director sign-off before operational use",
+    "generatedDate": "2026-05-02"
+  },
+  {
+    "id": "slb-petrobras-integrated-2025",
+    "tenderId": "slb-petrobras-integrated-2025",
+    "subject": "SLB / Petrobras Integrated Services — Mega-Tier Strategic Reference",
+    "decisionRequired": "Use as executive-level strategic positioning baseline for ultra-deepwater bids",
+    "tldr": "SLB awarded integrated services contract for ALL Petrobras offshore fields — 100+ deepwater wells, 9 ultra-deepwater rigs, 3-year term, April 2025 commencement. Scope bundles drilling + cementing + drilling fluids. Companion award: Atapu/Sepia completions (35 ultra-deepwater wells, mid-2026, Electris ICV technology). Mega-tier competitive tender in most structured procurement jurisdiction.",
+    "keyFacts": {
+      "what": "Integrated services contract (drilling + cementing + drilling fluids) + companion completions award",
+      "who": "Petrobras",
+      "where": "Brazil offshore — pre-salt (Santos / Campos basins), Atapu, Sepia",
+      "when": "April 2025 (integrated services start) / mid-2026 (completions start), 3-year term",
+      "howMuch": "Mega-tier; specific value not disclosed publicly"
+    },
+    "strategicSignal": "Mega-tier integrated service contracts decompose cleanly into adjacent completions awards — relevant for multi-line bidders. Differentiated technology (Electris ICV) wins specialty awards within the same operator family.",
+    "commercialImplication": "Big-3 mega-tier service contracts are increasingly structured as integrated-portfolio wins (drilling + cementing + fluids) bundled, with completions as separate technology-driven awards. Implication for non-Big-3 bidders: focus on technology differentiation in adjacent specialty awards rather than head-on integrated competition.",
+    "risks": [
+      "Pricing not disclosed — no benchmark for own bid economics",
+      "Bid evaluation weights not disclosed",
+      "Competitor bids not disclosed (only winner)",
+      "Public press release captures positioning, not negotiation detail"
+    ],
+    "winThemes": [
+      "Ultra-deepwater multi-decade track record",
+      "Integrated multi-service portfolio at scale",
+      "Differentiated technology (Electris ICV) for completions",
+      "Capacity to support 9 ultra-deepwater rigs simultaneously"
+    ],
+    "recommendedAction": "Use as strategic baseline for own ultra-deepwater positioning. If own portfolio includes specialty completions tech — Petrobras specialty awards (like Atapu/Sepia) are an addressable adjacent target.",
+    "sourceEvidence": [
+      "SLB Investor Center press release",
+      "SLB Atapu/Sepia completions press release",
+      "Rigzone, Offshore Magazine, World Oil corroborating coverage"
+    ],
+    "humanApprovalGate": "Executive review (CCO / VP Commercial) before strategic use",
+    "generatedDate": "2026-05-02"
+  }
+]

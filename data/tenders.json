@@ -1,0 +1,188 @@
+[
+  {
+    "id": "oil-india-wireline-2024",
+    "title": "Oil India — Wireline Logging Services (Rajasthan, Q4 2024)",
+    "client": "Oil India Limited",
+    "geography": "India / Rajasthan",
+    "serviceLine": "Wireline Logging",
+    "signalType": "past-won-with-competitor-signal",
+    "winner": "Baker Hughes",
+    "knownBidders": ["Baker Hughes", "Halliburton", "SLB"],
+    "contractValue": "Not disclosed in public source",
+    "contractType": "Award Intelligence",
+    "strategicRelevance": "high",
+    "scores": {
+      "strategicFit": 4,
+      "technicalFit": 5,
+      "commercialFit": 3,
+      "winProbability": 4
+    },
+    "technicalScope": "Wireline logging unit services for Oil India onshore Rajasthan operations. Public award documentation indicates Baker Hughes selected for wireline logging unit services in Q4 2024 contract awards. Adjacent awards in same period: Halliburton selected for Cementing & BHP Services (Baker Hughes was eligible bidder).",
+    "commercialSignal": "Public source confirms NOC competitive tender process completed. Adjacent service-line awards in same period offer cross-line competitor positioning data.",
+    "winThemes": [
+      "Wireline logging technical capability for onshore unconventional",
+      "NOC contract execution credibility in India",
+      "Long-term presence with state-owned operators"
+    ],
+    "risks": [
+      "Public source does not include full RFP package",
+      "Pricing details not disclosed publicly",
+      "Bid evaluation criteria inferred, not confirmed",
+      "Competitor strategy must be inferred carefully"
+    ],
+    "recommendation": "Use as win-pattern baseline for future wireline tenders in India / similar NOC environments. Cross-reference adjacent cementing award for competitive positioning.",
+    "approvalStatus": "Pending — bid director review required for any operational use",
+    "sourceType": "award-intelligence",
+    "evidenceStatus": "public-source-demo",
+    "sourceUrl": "https://www.oil-india.com/archive-tender-data/63",
+    "sourceUrlNote": "Tender archive index — specific Q4 2024 awards PDF requires portal browsing"
+  },
+  {
+    "id": "invictus-baker-hughes-zimbabwe",
+    "title": "Invictus Energy — Integrated Well Services (Cabora Bassa, Zimbabwe)",
+    "client": "Invictus Energy",
+    "geography": "Zimbabwe / Cabora Bassa basin",
+    "serviceLine": "Integrated Well Services",
+    "signalType": "past-won-integrated",
+    "winner": "Baker Hughes",
+    "knownBidders": ["Baker Hughes (winner)"],
+    "contractValue": "Not disclosed in public source",
+    "contractType": "Past Won Tender — Integrated Services",
+    "strategicRelevance": "high",
+    "scores": {
+      "strategicFit": 5,
+      "technicalFit": 5,
+      "commercialFit": 4,
+      "winProbability": 5
+    },
+    "technicalScope": "Integrated well services contract awarded by Invictus Energy for the Mukuyu-2 / Mzarabani-Msasa drilling campaign at Cabora Bassa basin. Scope: cementing, mudlogging, drilling fluids, tubular running, directional drilling and logging, wellhead equipment installation, project management. Letter of Intent Feb 2022, binding contract May 2022, drilling start July 2022.",
+    "commercialSignal": "Frontier-basin integrated package awarded sole-source after technical evaluation. Demonstrates how integrated multi-service scope (7+ services) wins as single award rather than fragmented bids.",
+    "winThemes": [
+      "Integrated multi-service package eliminates interface risk",
+      "Frontier-basin execution credibility (Africa onshore exploration)",
+      "Single project management ownership across drilling/cementing/fluids",
+      "Tubular running + wellhead bundled with directional drilling"
+    ],
+    "risks": [
+      "Single-bidder award reduces competitor signal in this case",
+      "Scope details from press release, not RFP",
+      "No public bid pricing for benchmarking"
+    ],
+    "recommendation": "Use as canonical integrated-services win-pattern. Highly transferable to similar frontier exploration campaigns where integration de-risks operator execution.",
+    "approvalStatus": "Public reference — usable as commercial-positioning baseline",
+    "sourceType": "press-release-confirmed",
+    "evidenceStatus": "public-source-demo",
+    "sourceUrl": "https://www.naturalgasworld.com/invictus-awards-well-services-contract-to-baker-hughes-96201",
+    "sourceUrlNote": "Multiple corroborating outlets: Oil Review Africa, Energy Voice, Energy-Pedia"
+  },
+  {
+    "id": "slb-petrobras-integrated-2025",
+    "title": "SLB — Petrobras Integrated Services (offshore Brazil, 100+ deepwater wells)",
+    "client": "Petrobras",
+    "geography": "Brazil / offshore (pre-salt, Santos Basin, Campos Basin)",
+    "serviceLine": "Integrated Drilling + Cementing + Drilling Fluids",
+    "signalType": "award-intelligence-mega",
+    "winner": "SLB",
+    "knownBidders": ["SLB (winner)", "Big-3 service competitors typically pre-qualified"],
+    "contractValue": "Not disclosed publicly; mega-deal scale (100+ wells, 9 ultra-deepwater rigs, 3-year term)",
+    "contractType": "Award Intelligence — Executive-Level",
+    "strategicRelevance": "high",
+    "scores": {
+      "strategicFit": 5,
+      "technicalFit": 5,
+      "commercialFit": 4,
+      "winProbability": 3
+    },
+    "technicalScope": "Integrated services contract for all Petrobras offshore fields in Brazil. Scope includes drilling, cementing, drilling fluids services. Up to 9 ultra-deepwater rigs. Operations commenced April 2025, 3-year term. Companion contract: 35 ultra-deepwater wells completions (Atapu/Sepia, Santos Basin, mid-2026 start), featuring SLB Electris high-flow-rate interval control valves.",
+    "commercialSignal": "Mega-tier competitive tender in most structured procurement jurisdiction (Petrobras hardline). Demonstrates winning bundle for ultra-deepwater (drilling + cementing + fluids) and that completions (ICV) is awarded separately even in same operator family.",
+    "winThemes": [
+      "Ultra-deepwater multi-decade track record",
+      "Integrated multi-service portfolio at scale (drilling + cementing + fluids)",
+      "Differentiated technology (Electris ICV) for completions",
+      "Capacity to support 9 ultra-deepwater rigs simultaneously"
+    ],
+    "risks": [
+      "Pricing not disclosed — no benchmark for own bid economics",
+      "Bid evaluation weights not disclosed",
+      "Competitor bids not disclosed (only winner)",
+      "Public press release captures positioning, not negotiation detail"
+    ],
+    "recommendation": "Use for executive-level strategic positioning. Note: mega-tier integrated service contracts decompose cleanly into adjacent completions awards — relevant for multi-line bidders.",
+    "approvalStatus": "Public reference — strategic baseline only",
+    "sourceType": "press-release-confirmed",
+    "evidenceStatus": "public-source-demo",
+    "sourceUrl": "https://investorcenter.slb.com/news-releases/news-release-details/slb-awarded-integrated-services-contract-all-petrobras-offshore",
+    "sourceUrlNote": "Two related contracts: integrated services (April 2025 start) + Atapu/Sepia completions (mid-2026 start)"
+  },
+  {
+    "id": "halliburton-guyana-eoi-environmental",
+    "title": "Halliburton Guyana — Environmental Consulting Services EOI",
+    "client": "Halliburton (procurement-side, not operator)",
+    "geography": "Guyana",
+    "serviceLine": "Environmental Consulting (off-core)",
+    "signalType": "eoi-pre-tender",
+    "winner": null,
+    "knownBidders": ["Open EOI — pre-bidder identification"],
+    "contractValue": "Not specified in EOI",
+    "contractType": "Expression of Interest — Pre-Tender",
+    "strategicRelevance": "medium",
+    "scores": {
+      "strategicFit": 3,
+      "technicalFit": 2,
+      "commercialFit": 3,
+      "winProbability": 0
+    },
+    "technicalScope": "Environmental consulting services EOI published by Halliburton Guyana procurement. Document includes RFP/RFI structure, scope, requirements, submission email, deadline, required company documentation, local registration requirements. Off-core for oilfield-services capability matrix.",
+    "commercialSignal": "Inverted angle — Big-3 service company is here the buyer, not bidder. Useful intelligence on Halliburton's local-content posture in Guyana, environmental compliance pipeline, and how Big-3 procurement organisations structure pre-tender outreach.",
+    "winThemes": [
+      "Not applicable — pre-tender EOI; bidder identification stage"
+    ],
+    "risks": [
+      "Off-core service line for typical oilfield services capability matrix",
+      "Limited transferability to drilling/wireline/cementing tender preparation"
+    ],
+    "recommendation": "Use as schema test case for EOI subtype classification. Demonstrates how Big-3 themselves source local-content services. Lower priority for energy-services bidder but high for understanding procurement-side mechanics.",
+    "approvalStatus": "Schema calibration source — not bid-ready",
+    "sourceType": "eoi",
+    "evidenceStatus": "public-source-demo",
+    "sourceUrl": "Requires discovery — Halliburton Guyana procurement portal",
+    "sourceUrlNote": "URL pending direct portal browsing"
+  },
+  {
+    "id": "oil-india-ids2-2022",
+    "title": "Oil India — Integrated Drilling Services (IDS-2, October 2022)",
+    "client": "Oil India Limited",
+    "geography": "India",
+    "serviceLine": "Integrated Drilling Services",
+    "signalType": "past-lost-competitor-comparison",
+    "winner": "SLB / M-I Consortium",
+    "knownBidders": ["Baker Hughes", "Schlumberger / M-I (winner)", "Halliburton"],
+    "contractValue": "Not disclosed publicly",
+    "contractType": "Historical Tender Pack — Past Lost / Competitor Comparison",
+    "strategicRelevance": "high",
+    "scores": {
+      "strategicFit": 4,
+      "technicalFit": 4,
+      "commercialFit": 3,
+      "winProbability": 2
+    },
+    "technicalScope": "Integrated Drilling Services tender (IDS-2) published by Oil India in October 2022. Three-bidder competitive tender involving all Big-3. Awarded to SLB / M-I consortium. Provides explicit competitor lineup with outcome — most valuable single document type for win/loss memory baseline.",
+    "commercialSignal": "Public lost/won comparative source. One document yields 3+ data points (multiple bidders × explicit outcome). Demonstrates consortium structure as competitive lever in Indian NOC integrated-drilling tenders.",
+    "winThemes": [
+      "Integrated drilling services packaged via consortium (SLB + M-I drilling fluids)",
+      "Operator preference for bundled drilling + fluids in single award",
+      "Long-term India NOC presence and execution"
+    ],
+    "risks": [
+      "Specific evaluation weights not disclosed",
+      "Lost-bidder pricing not in public domain",
+      "Consortium pricing structure inferred only"
+    ],
+    "recommendation": "Highest-value reference for India NOC integrated-drilling competitive radar. Cross-link with [[oil-india-wireline-2024]] — same operator, different service line, different winner — to build full Oil India procurement profile.",
+    "approvalStatus": "Public reference — competitive baseline",
+    "sourceType": "historical-tender-pack",
+    "evidenceStatus": "public-source-demo",
+    "sourceUrl": "https://www.oil-india.com/archive-tender-data/63",
+    "sourceUrlNote": "Specific IDS-2 tender pack requires Oil India archive browsing"
+  }
+]
